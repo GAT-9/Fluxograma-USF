@@ -80,9 +80,8 @@ function CategoryTab({
       onClick={onClick}
       onMouseEnter={() => setHovered(true)}
       onMouseLeave={() => setHovered(false)}
-      className={`shrink-0 flex items-center gap-2 px-3 sm:px-4 py-2.5 rounded-full text-xs sm:text-sm font-medium transition-all duration-200 border ${
-        isActive ? "shadow-md" : "text-slate-600 hover:text-slate-900"
-      }`}
+      className={`shrink-0 flex items-center gap-2 px-3 sm:px-4 py-2.5 rounded-full text-xs sm:text-sm font-medium transition-all duration-200 border ${isActive ? "shadow-md" : "text-slate-600 hover:text-slate-900"
+        }`}
       style={{
         fontFamily: "'DM Sans', sans-serif",
         borderColor: isActive || hovered ? theme.border : undefined,
@@ -160,9 +159,8 @@ function FaqCard({
           </p>
         </div>
         <ChevronDown
-          className={`shrink-0 w-5 h-5 text-slate-400 mt-1 transition-transform duration-300 ${
-            open ? "rotate-180 text-teal-600" : ""
-          }`}
+          className={`shrink-0 w-5 h-5 text-slate-400 mt-1 transition-transform duration-300 ${open ? "rotate-180 text-teal-600" : ""
+            }`}
         />
       </button>
 
@@ -261,7 +259,7 @@ export default function Home() {
                 className="text-slate-800 font-bold text-sm leading-tight block truncate"
                 style={{ fontFamily: "'DM Sans', sans-serif" }}
               >
-                Portal USF Vereador Durval Samuel de Souza
+                Central de Fluxogramas da USF Vereador Durval Samuel de Souza
               </span>
               <span className="text-slate-400 text-xs block truncate">
                 Fluxogramas Assistenciais — PET
@@ -302,9 +300,9 @@ export default function Home() {
               className="text-white text-3xl md:text-4xl font-bold leading-tight mb-3"
               style={{ fontFamily: "'DM Sans', sans-serif" }}
             >Fluxogramas de
-              <br/>
+              <br />
               <span className="text-cyan-300">
-              Vigilância em Saúde</span>
+                Vigilância em Saúde</span>
             </h1>
             <p className="text-slate-200 text-sm max-w-md leading-relaxed">
               Protocolos passo a passo para a equipe da unidade — desde a recepção até a
@@ -465,7 +463,7 @@ export default function Home() {
               className="text-slate-600 text-sm font-semibold"
               style={{ fontFamily: "'DM Sans', sans-serif" }}
             >
-              Portal USF Vereador Durval Samuel de Souza
+              Central de Fluxogramas da USF Vereador Durval Samuel de Souza
             </span>
           </div>
           <p className="text-slate-400 text-xs text-center">
